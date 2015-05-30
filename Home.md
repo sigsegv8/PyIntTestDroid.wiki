@@ -7,5 +7,5 @@ Installation
 Use easy_install to install the library
 
 ```
-$ easy_install PyIntTestDroid
+$ easy_install PyIntTestDroid/
 ```
