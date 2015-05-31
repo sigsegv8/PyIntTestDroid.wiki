@@ -4,7 +4,7 @@ PyIntTestDroid is a python tool that simplifies integration test script creation
 
 Support
 ------------------
-This library will support Android devices connected through serial port, USB, and over TCP/IP
+This library will support Android devices connected through serial port, USB, and over TCP/IP. You must have root permissions when using through serial port.
 
 Installation
 ------------------
